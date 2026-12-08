@@ -23,6 +23,14 @@ Noted: If missing type package try this command to install the missing:
 npm install -D @types/estree
 ```
 
+After do that noted follow no do this step make sure it fix safe:
+```bash
+1. Press
+--> Ctrl + Shift + P
+2. type
+--> TypeScript: Restart TS Server
+```
+
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
