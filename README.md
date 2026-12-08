@@ -18,6 +18,10 @@ pnpm dev
 # or
 bun dev
 ```
+Noted: If missing type package try this command to install the missing:
+```bash
+npm install -D @types/estree
+```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
