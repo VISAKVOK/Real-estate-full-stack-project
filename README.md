@@ -23,7 +23,7 @@ Noted: If missing type package try this command to install the missing:
 npm install -D @types/estree
 ```
 
-After do that noted follow no do this step make sure it fix safe:
+After do that noted follow this step make sure it fix safe:
 
 1. Press
 ```bash
