@@ -24,10 +24,13 @@ npm install -D @types/estree
 ```
 
 After do that noted follow no do this step make sure it fix safe:
-```bash
+
 1. Press
+```bash
 --> Ctrl + Shift + P
-2. type
+```
+2. Type
+```bash
 --> TypeScript: Restart TS Server
 ```
 
