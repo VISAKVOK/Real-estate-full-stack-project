@@ -27,11 +27,11 @@ After do that noted follow no do this step make sure it fix safe:
 
 1. Press
 ```bash
---> Ctrl + Shift + P
+Ctrl + Shift + P
 ```
 2. Type
 ```bash
---> TypeScript: Restart TS Server
+TypeScript: Restart TS Server
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
