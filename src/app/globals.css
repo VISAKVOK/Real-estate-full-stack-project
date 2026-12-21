@@ -7,27 +7,90 @@
 
 /* ADDED: Stitch "Architectural Valuation & Property Intelligence" design tokens */
 @theme inline {
-  --color-primary: #00162e;
-  --color-primary-container: #142b45;
-  --color-on-primary-container: #7d93b2;
-  --color-secondary: #7c5800;
-  --color-secondary-container: #fdca6a;
-  --color-secondary-fixed: #ffdea6;
-  --color-surface: #f4faff;
-  --color-surface-low: #e9f6fd;
-  --color-surface-container: #e3f0f8;
-  --color-surface-high: #ddeaf2;
-  --color-on-surface: #111d23;
-  --color-on-surface-variant: #43474d;
+  --color-primary: #0b1f3a;
+  --color-primary-container: #163963;
+  --color-on-primary-container: #bfdbfe;
+  --color-secondary: #2563eb;
+  --color-secondary-container: #dbeafe;
+  --color-secondary-fixed: #eff6ff;
+  --color-accent: #fbbf24;
+  --color-orange: #f97316;
+  --color-success: #10b981;
+  --color-purple: #8b5cf6;
+  --color-error: #ef4444;
+  --color-surface: #f8fafc;
+  --color-surface-low: #f1f5f9;
+  --color-surface-container: #eaf0f8;
+  --color-surface-high: #e2e8f0;
+  --color-on-surface: #0f172a;
+  --color-on-surface-variant: #475569;
   --font-heading: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
 /* CHANGED: Replaced commented-out template rules with clean base theme styling */
 body {
-  background-color: #f4faff;
-  color: #111d23;
+  background-color: #f8fafc;
+  color: #0f172a;
   font-family: var(--font-sans);
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  outline-color: #2563eb;
+}
+.page-container {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+@media (min-width: 640px) {
+  .page-container {
+    padding-inline: 1.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .page-container {
+    padding-inline: 2rem;
+  }
+}
+.card {
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 8px 30px rgb(15 23 42 / 0.06);
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background: #2563eb;
+  color: white;
+  padding: 0.75rem 1.1rem;
+  font-weight: 700;
+  transition: 0.2s;
+}
+.btn-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background: white;
+  color: #0b1f3a;
+  padding: 0.75rem 1.1rem;
+  font-weight: 700;
+  border: 1px solid #e2e8f0;
 }
 
 h1,

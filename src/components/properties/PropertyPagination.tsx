@@ -29,9 +29,8 @@ export default function PropertyPagination({
       className="flex flex-col sm:flex-row items-center justify-between gap-4 py-5 px-6 bg-white border border-surface-high rounded-xl shadow-sm"
     >
       <div className="text-sm text-on-surface-variant">
-        Showing{" "}
-        <span className="font-semibold text-primary">{startItem}</span> to{" "}
-        <span className="font-semibold text-primary">{endItem}</span> of{" "}
+        Showing <span className="font-semibold text-primary">{startItem}</span>{" "}
+        to <span className="font-semibold text-primary">{endItem}</span> of{" "}
         <span className="font-semibold text-primary">{totalItems}</span>{" "}
         properties
       </div>

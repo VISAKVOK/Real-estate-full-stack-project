@@ -13,7 +13,7 @@ interface PropertyFiltersProps {
   hasActiveFilters: boolean;
   onFilterChange: <K extends keyof PropertyFilterState>(
     key: K,
-    value: PropertyFilterState[K]
+    value: PropertyFilterState[K],
   ) => void;
   onSortChange: (sort: SortOption) => void;
   onClearFilters: () => void;
@@ -305,7 +305,7 @@ export default function PropertyFilters({
               onChange={(e) => onSortChange(e.target.value as SortOption)}
               className="w-full sm:w-52 bg-white border border-surface-high px-3 py-1.5 rounded-lg text-sm font-medium text-primary focus:outline-none focus:border-primary cursor-pointer"
             >
-              <option value="accuracy">Estimation Accuracy</option>
+              <option value="accuracy">Recommended</option>
               <option value="price-asc">Price: Low to High</option>
               <option value="price-desc">Price: High to Low</option>
               <option value="newest">Newest Additions</option>

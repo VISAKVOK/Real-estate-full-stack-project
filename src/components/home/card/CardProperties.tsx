@@ -192,7 +192,7 @@ export default function CardProperties({
         </Link>
         <Link
           href="/estimate-price"
-          title="Instant Algorithmic Valuation"
+          title="Estimate a similar property"
           aria-label={`Estimate value for ${item.title}`}
           className="w-10 h-10 rounded-lg bg-secondary-container hover:bg-secondary text-primary hover:text-white flex items-center justify-center transition-colors shadow-xs shrink-0"
         >

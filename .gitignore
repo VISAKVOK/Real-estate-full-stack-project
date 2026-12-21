@@ -32,6 +32,12 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+!.env.local.example
+!backend/.env.example
+backend/vendor/
+backend/storage/*.key
+backend/public/storage
 
 # vercel
 .vercel

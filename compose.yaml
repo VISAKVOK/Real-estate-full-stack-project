@@ -1,0 +1,26 @@
+name: estate-value
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/php/Dockerfile
+    container_name: estate_backend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:80"
+    volumes:
+      - ./backend:/var/www/html
+      - backend_vendor:/var/www/html/vendor
+    environment:
+      APACHE_DOCUMENT_ROOT: /var/www/html/public
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks: [estate_network]
+
+networks:
+  estate_network:
+    name: estate_network
+
+volumes:
+  backend_vendor:
